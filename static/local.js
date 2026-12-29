@@ -1,3 +1,8 @@
+/*
+ * yabv — Yet Another bulletin viewer
+ * Copyright (C) 2026 Pietro Giannini
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 var session = {};
 
 const Constants = {   
@@ -6,7 +11,6 @@ const Constants = {
 	// porta di ascolto
 	LISTENFROM  : 4005,
 	TIMEOUT_MS : 30000,
-	// token github petrus-giannini
 	LINK  : {
 		BCR : {
 			REPO_URL  : "https://api.github.com/repos/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/git/trees/master:files",
